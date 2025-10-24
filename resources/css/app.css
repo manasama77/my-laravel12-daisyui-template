@@ -5,49 +5,11 @@
  * DaisyUI Plugin Configuration
  * @link https://daisyui.com/docs/config/
  * DaisyUI 5.3.8 with Tailwind CSS 4.1
+ *
+ * Note: Using simplified config to avoid CSS optimization warnings
+ * All themes are included by default when no config is provided
  */
-@plugin 'daisyui' {
-    themes:
-        [ 'light',
-        'dark',
-        'cupcake',
-        'bumblebee',
-        'emerald',
-        'corporate',
-        'synthwave',
-        'retro',
-        'cyberpunk',
-        'valentine',
-        'halloween',
-        'garden',
-        'forest',
-        'aqua',
-        'lofi',
-        'pastel',
-        'fantasy',
-        'wireframe',
-        'black',
-        'luxury',
-        'dracula',
-        'cmyk',
-        'autumn',
-        'business',
-        'acid',
-        'lemonade',
-        'night',
-        'coffee',
-        'winter',
-        'dim',
-        'nord',
-        'sunset'];
-    darktheme: 'dark';
-    base: true;
-    styled: true;
-    utils: true;
-    prefix: '';
-    logs: true;
-    themeroot: ':root';
-}
+@plugin 'daisyui';
 
 @source '../views';
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
@@ -111,7 +73,7 @@
 }
 
 [data-flux-label] {
-    @apply !mb-0 !leading-tight;
+    @apply mb-0! leading-tight!;
 }
 
 input:focus[data-flux-control],
