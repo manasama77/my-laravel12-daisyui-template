@@ -1,0 +1,33 @@
+# Vendor
+/vendor
+/node_modules
+
+# Build
+/public/build
+/public/hot
+/public/storage
+
+# Storage & Cache
+/storage/*.key
+/bootstrap/cache/*
+/.phpunit.result.cache
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE
+/.idea
+/.vscode
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Laravel specific
+/database/*.sqlite
+/database/*.sqlite-journal

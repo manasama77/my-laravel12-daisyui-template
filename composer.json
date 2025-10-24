@@ -73,7 +73,10 @@
         ],
         "pre-package-uninstall": [
             "Illuminate\\Foundation\\ComposerScripts::prePackageUninstall"
-        ]
+        ],
+        "pint": "vendor/bin/pint",
+        "pint:fix": "vendor/bin/pint -- --fix",
+        "pint:dirty": "vendor/bin/pint -- --dirty"
     },
     "extra": {
         "laravel": {

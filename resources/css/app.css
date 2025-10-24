@@ -9,14 +9,23 @@
  * Note: Using simplified config to avoid CSS optimization warnings
  * All themes are included by default when no config is provided
  */
-@plugin 'daisyui';
+@plugin "daisyui" {
+    /* themes:
+        lofi --default,
+        black --prefersdark; */
+    themes:
+        [ 'lofi',
+        'black'];
+    darktheme: 'black';
+}
 
 @source '../views';
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 @source '../../vendor/livewire/flux-pro/stubs/**/*.blade.php';
 @source '../../vendor/livewire/flux/stubs/**/*.blade.php';
 
-@custom-variant dark (&:where(.dark, .dark *));
+@custom-variant dark (&:where([data-theme=black], [data-theme=black] *));
+/* @custom-variant dark (&:where(.dark, .dark *)); */
 
 @theme {
     --font-sans:
